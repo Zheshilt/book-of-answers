@@ -8,7 +8,7 @@
 
 ## 在线体验
 
-[打开答案之书 →](https://Zheshilt.github.io/book_of_answers/)
+[打开答案之书 →](https://zheshilt.github.io/book-of-answers/)
 
 ## 怎么玩
 
